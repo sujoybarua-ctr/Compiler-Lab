@@ -1,5 +1,5 @@
 // Compiler Design - Final Bonus (DFA String Acceptance Simulator)
-// Author: Kazi Tahmidur Rahman
+// Author: Sujoy Barua
 
 #include <iostream>
 #include <string>
